@@ -1,7 +1,7 @@
 Summary:	GNOME application to help you manage your book collection
 Name:		alexandria
 Version:	0.6.8
-Release:	5
+Release:	6
 URL:		https://alexandria.rubyforge.org/
 Source0:	http://files.rubyforge.vm.bytemark.co.uk/alexandria/%name-%version.tar.gz
 Patch0:		alexandria-0.6.8-ruby-1.9.1.patch
@@ -39,7 +39,7 @@ Alexandria:
 
 %prep
 %setup -q
-%patch0 -p1 -b .ruby19~
+%patch 0 -p1 -b .ruby19~
 
 %build
 rake --trace build
